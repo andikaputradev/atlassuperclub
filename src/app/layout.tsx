@@ -88,7 +88,7 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: "google-site-verification=KFuImd90h7FDUeZ5rhY6NqQR0tCD70TUR2ILR9jjaq4",
+    google: "Fos-Zmz6r5usOTK-AHOaKLUeebf2CWsIkI73WFVEaN8",
   },
   category: "nightlife",
 };
